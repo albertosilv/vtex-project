@@ -1,0 +1,22 @@
+{
+  "contact-product-form": {
+    "component": "ContactProductForm",
+    "composition": "children",
+    "allowed": "*"
+  },
+  "editable-carousel": {
+    "component": "EditableCarousel",
+    "composition": "children",
+    "allowed": ["carousel-item", "rich-text", "store.image", "flex-layout"]
+  },
+  "carousel-item": {
+    "component": "CarouselItem",
+    "composition": "children",
+    "allowed": "*"
+  },
+   "store.image": {
+    "component": "Image",
+    "composition": "children",
+    "allowed": "*"
+  }
+}

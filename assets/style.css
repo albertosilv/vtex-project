@@ -1,0 +1,237 @@
+/* Institutional Guarantee - Layout Correto */
+
+/* Container Principal */
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* Título Principal */
+.main-title {
+  text-align: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4rem 2rem;
+  margin: 0 -1rem 2rem -1rem;
+  border-radius: 0 0 20px 20px;
+}
+
+.main-title h1 {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Descrição */
+.description-text {
+  text-align: center;
+  color: #555;
+  background: #f8f9fa;
+  padding: 2.5rem;
+  border-radius: 16px;
+  border-left: 5px solid #667eea;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  max-width: 900px;
+  margin: 2rem auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.description-text strong {
+  color: #667eea;
+}
+
+/* Título do Formulário */
+.form-title {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.form-title h2 {
+  color: #2d3748;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.form-title p {
+  color: #718096;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Features Section - ÚNICA parte que fica lado a lado */
+.features-section {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 3rem 0;
+  padding: 3rem 0;
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+  border-radius: 20px;
+}
+
+/* Cada Feature Card */
+.feature-text {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  flex: 1;
+  min-width: 250px;
+  max-width: 320px;
+  text-align: center;
+  border-top: 5px solid #667eea;
+  transition: all 0.3s ease;
+}
+
+.feature-text:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.feature-text h3 {
+  color: #4a5568;
+  margin-bottom: 1.2rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.feature-text p {
+  color: #718096;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .features-section {
+    gap: 1.5rem;
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .feature-text {
+    padding: 2rem 1.5rem;
+    min-width: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-title {
+    padding: 3rem 1rem;
+    margin: 0 -1rem 1.5rem -1rem;
+  }
+  
+  .main-title h1 {
+    font-size: 2.2rem;
+  }
+  
+  .description-text {
+    padding: 2rem 1.5rem;
+    margin: 1.5rem auto;
+    font-size: 1rem;
+  }
+  
+  .form-title h2 {
+    font-size: 1.7rem;
+  }
+  
+  .features-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+    margin: 2rem 0;
+  }
+  
+  .feature-text {
+    width: 100%;
+    max-width: 400px;
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-title h1 {
+    font-size: 1.8rem;
+  }
+  
+  .main-title {
+    padding: 2.5rem 1rem;
+  }
+  
+  .description-text {
+    padding: 1.5rem 1rem;
+    border-radius: 12px;
+  }
+  
+  .form-title h2 {
+    font-size: 1.5rem;
+  }
+  
+  .feature-text {
+    padding: 1.8rem 1.2rem;
+  }
+  
+  .feature-text h3 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.main-title, .description-text, .form-title, .features-section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Delay para animação sequencial */
+.description-text {
+  animation-delay: 0.1s;
+}
+
+.form-title {
+  animation-delay: 0.2s;
+}
+
+.features-section {
+  animation-delay: 0.3s;
+}
+.banner-slide {
+  position: relative;
+  height: 600px;
+}
+
+.banner-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.banner-title,
+.banner-text {
+  position: relative;
+  z-index: 2;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px;
+}

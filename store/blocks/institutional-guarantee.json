@@ -1,0 +1,289 @@
+{
+  "store.custom#institutional-guarantee": {
+    "blocks": [
+      "slider-layout#banner-top",
+      "rich-text#main-title",
+      "rich-text#description",
+      "rich-text#carousel-title",
+      "editable-carousel#testimonials",
+      "rich-text#form-title",
+      "flex-layout.row#features",
+      "contact-product-form"
+    ]
+  },
+  "slider-layout#banner-top": {
+    "children": [
+      "flex-layout.row#slide-1",
+      "flex-layout.row#slide-2",
+      "flex-layout.row#slide-3"
+    ],
+    "props": {
+      "autoplay": {
+        "timeout": 5000,
+        "stopOnHover": true
+      },
+      "itemsPerPage": 1,
+      "showNavigationArrows": "always",
+      "showPaginationDots": "always",
+      "infinite": true,
+      "blockClass": "banner-slider"
+    }
+  },
+  "flex-layout.row#slide-1": {
+    "children": [
+      "image#banner-bg-1",
+      "rich-text#banner-title-1",
+      "rich-text#banner-text-1"
+    ],
+    "props": {
+      "blockClass": "banner-slide",
+      "preventVerticalStretch": true,
+      "horizontalAlign": "left",
+      "verticalAlign": "middle"
+    }
+  },
+  "flex-layout.row#slide-2": {
+    "children": [
+      "image#banner-bg-2",
+      "rich-text#banner-title-2",
+      "rich-text#banner-text-2"
+    ],
+    "props": {
+      "blockClass": "banner-slide",
+      "preventVerticalStretch": true,
+      "horizontalAlign": "center",
+      "verticalAlign": "middle"
+    }
+  },
+  "flex-layout.row#slide-3": {
+    "children": [
+      "image#banner-bg-3",
+      "rich-text#banner-title-3",
+      "rich-text#banner-text-3"
+    ],
+    "props": {
+      "blockClass": "banner-slide",
+      "preventVerticalStretch": true,
+      "horizontalAlign": "right",
+      "verticalAlign": "middle"
+    }
+  },
+  "image#banner-bg-1": {
+    "props": {
+      "src": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=600&q=80",
+      "alt": "Garantia de 12 meses em todos os produtos",
+      "blockClass": "banner-background",
+      "maxHeight": "600px",
+      "width": "100%"
+    }
+  },
+  "image#banner-bg-2": {
+    "props": {
+      "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=600&q=80",
+      "alt": "Suporte técnico especializado disponível",
+      "blockClass": "banner-background",
+      "maxHeight": "600px",
+      "width": "100%"
+    }
+  },
+  "image#banner-bg-3": {
+    "props": {
+      "src": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=600&q=80",
+      "alt": "Rede de assistência técnica em todo Brasil",
+      "blockClass": "banner-background",
+      "maxHeight": "600px",
+      "width": "100%"
+    }
+  },
+  "rich-text#banner-title-1": {
+    "props": {
+      "text": "# 🛡️ Garantia de 12 Meses",
+      "textAlignment": "LEFT",
+      "font": "t-heading-1",
+      "textColor": "#FFFFFF",
+      "blockClass": "banner-title slide-1-title",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#banner-text-1": {
+    "props": {
+      "text": "Todos os nossos produtos têm **cobertura total** contra defeitos de fabricação por um ano completo. Sua tranquilidade é nossa prioridade.",
+      "textAlignment": "LEFT",
+      "font": "t-heading-4",
+      "textColor": "#FFFFFF",
+      "blockClass": "banner-text slide-1-text"
+    }
+  },
+  "rich-text#banner-title-2": {
+    "props": {
+      "text": "# 📞 Suporte Técnico 24/7",
+      "textAlignment": "CENTER",
+      "font": "t-heading-1",
+      "textColor": "#FFFFFF",
+      "blockClass": "banner-title slide-2-title",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#banner-text-2": {
+    "props": {
+      "text": "Equipe especializada disponível para **atendimento remoto**. Resolva dúvidas técnicas sem sair de casa.",
+      "textAlignment": "CENTER",
+      "font": "t-heading-4",
+      "textColor": "#FFFFFF",
+      "blockClass": "banner-text slide-2-text",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#banner-title-3": {
+    "props": {
+      "text": "# 🏢 Rede Nacional de Assistência",
+      "textAlignment": "CENTER",
+      "font": "t-heading-1",
+      "textColor": "#FFFFFF",
+      "blockClass": "banner-title slide-3-title",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#banner-text-3": {
+    "props": {
+      "text": "Mais de **50 centros autorizados** em todo o Brasil. Encontre a assistência técnica mais próxima de você.",
+      "textAlignment": "RIGHT",
+      "font": "t-heading-4",
+      "textColor": "#FFFFFF",
+      "blockClass": "banner-text slide-3-text"
+    }
+  },
+  "flex-layout.row#features": {
+    "children": [
+      "rich-text#feature-1",
+      "rich-text#feature-2",
+      "rich-text#feature-3"
+    ],
+    "props": {
+      "blockClass": "features-section",
+      "horizontalAlign": "center",
+      "colSizing": "equal",
+      "colGap": 6,
+      "paddingTop": 6,
+      "paddingBottom": 6
+    }
+  },
+  "editable-carousel#testimonials": {
+    "props": {
+      "showArrows": "always",
+      "showDots": "always",
+      "autoplay": true,
+      "autoplaySpeed": 5000,
+      "itemsPerPage": {
+        "desktop": 2,
+        "tablet": 1,
+        "phone": 1
+      },
+      "arrowSize": 50
+    },
+    "children": [
+      "carousel-item#testimonial-1",
+      "carousel-item#testimonial-2",
+      "carousel-item#testimonial-3"
+    ]
+  },
+  "carousel-item#testimonial-1": {
+    "props": {
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200&q=80",
+      "imageAlt": "Cliente satisfeito com atendimento da garantia",
+      "title": "João Silva, São Paulo",
+      "description": "**\"Produto apresentou defeito após 8 meses.** A equipe de garantia foi extremamente ágil. Em 48 horas já tinham autorizado a troca e enviado um novo. Atendimento excelente!\"",
+      "link": "",
+      "linkNewTab": false
+    }
+  },
+  "carousel-item#testimonial-2": {
+    "props": {
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200&q=80",
+      "imageAlt": "Cliente elogiando suporte técnico",
+      "title": "Maria Santos, Rio de Janeiro",
+      "description": "**\"Dúvida técnica resolvida em minutos!** O suporte remoto conseguiu me orientar passo a passo. Não precisei levar o produto à assistência. Praticidade que faz a diferença.\"",
+      "link": "",
+      "linkNewTab": false
+    }
+  },
+  "carousel-item#testimonial-3": {
+    "props": {
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200&q=80",
+      "imageAlt": "Cliente contente com processo de troca",
+      "title": "Carlos Oliveira, Belo Horizonte",
+      "description": "**\"Troca realizada em 3 dias úteis.** Sem burocracia, sem estresse. O novo produto chegou perfeito e já está em uso. Recomendo a garantia para todos!\"",
+      "link": "",
+      "linkNewTab": false
+    }
+  },
+  "rich-text#main-title": {
+    "props": {
+      "text": "# 🛡️ Garantia & Suporte",
+      "textAlignment": "CENTER",
+      "font": "t-heading-1",
+      "textPosition": "CENTER",
+      "blockClass": "main-title",
+      "paddingTop": 8,
+      "paddingBottom": 4
+    }
+  },
+  "rich-text#carousel-title": {
+    "props": {
+      "text": "## 👍 O que nossos clientes dizem",
+      "textAlignment": "CENTER",
+      "font": "t-heading-2",
+      "blockClass": "carousel-title",
+      "paddingTop": 8,
+      "paddingBottom": 4
+    }
+  },
+  "rich-text#description": {
+    "props": {
+      "text": "Na nossa loja, a satisfação do cliente é a nossa principal prioridade. Por isso, oferecemos uma **política de garantia abrangente** que cobre todos os produtos contra defeitos de fabricação por um período de **12 meses** a partir da data da compra.\n\nEntendemos que imprevistos podem acontecer, e estamos aqui para ajudar. Nossa equipe de suporte técnico especializado está disponível para orientá-lo na resolução de problemas, seja por meio de assistência remota, reparos em nossa rede autorizada ou processos de troca simplificados.\n\nNosso compromisso vai além da venda: queremos garantir que você tenha a melhor experiência possível com cada produto adquirido. Para acionar a garantia ou solicitar suporte, basta preencher o formulário abaixo com os detalhes necessários. Responderemos em até **24 horas úteis** com as orientações para resolver sua questão da forma mais rápida e eficiente.",
+      "textAlignment": "CENTER",
+      "font": "t-body",
+      "textPosition": "CENTER",
+      "blockClass": "description-text",
+      "paddingTop": 4,
+      "paddingBottom": 8
+    }
+  },
+  "rich-text#form-title": {
+    "props": {
+      "text": "## 📋 Relatar Problema com Produto",
+      "textAlignment": "CENTER",
+      "font": "t-heading-2",
+      "blockClass": "form-title",
+      "paddingTop": 8,
+      "paddingBottom": 4
+    }
+  },
+  "rich-text#feature-1": {
+    "props": {
+      "text": "### ⏰ Suporte Rápido\n\nResposta em até 24 horas úteis para todas as solicitações de garantia.",
+      "textAlignment": "CENTER",
+      "font": "t-body",
+      "blockClass": "feature-text",
+      "padding": 4
+    }
+  },
+  "rich-text#feature-2": {
+    "props": {
+      "text": "### 🔄 Troca Simplificada\n\nProcesso de troca ágil, sem burocracia, concluído em até 5 dias úteis.",
+      "textAlignment": "CENTER",
+      "font": "t-body",
+      "blockClass": "feature-text",
+      "padding": 4
+    }
+  },
+  "rich-text#feature-3": {
+    "props": {
+      "text": "### 🛠️ Rede Autorizada\n\nMais de 50 centros de assistência técnica em todo o território nacional.",
+      "textAlignment": "CENTER",
+      "font": "t-body",
+      "blockClass": "feature-text",
+      "padding": 4
+    }
+  }
+}

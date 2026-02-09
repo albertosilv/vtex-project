@@ -1,0 +1,59 @@
+{
+  "vendor": "frncubo",
+  "name": "institutional-guarantee",
+  "version": "0.0.5",
+  "title": "Institutional Guarantee",
+  "description": "Página institucional para garantia e suporte de produtos",
+  "builders": {
+    "react": "3.x",
+    "store": "0.x",
+    "messages": "1.x",
+    "assets": "0.x"
+  },
+  "dependencies": {
+    "vtex.styleguide": "9.x",
+    "vtex.css-handles": "1.x",
+    "vtex.store": "2.x",
+    "vtex.store-components": "3.x",
+    "vtex.store-form": "0.x",
+    "vtex.store-icons": "0.x",
+    "vtex.rich-text": "0.x",
+    "vtex.flex-layout": "0.x",
+    "vtex.responsive-layout": "0.x",
+    "vtex.slider-layout": "0.x",
+    "vtex.store-image": "0.x",
+    "vtex.list-context": "0.x",
+    "vtex.device-detector": "0.x",
+    "vtex.render-runtime": "8.x"
+  },
+  "registries": [
+    "smartcheckout"
+  ],
+  "policies": [
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "api.vtex.com",
+        "path": "/api/*"
+      }
+    },
+    {
+      "name": "ADMIN_DS"
+    },
+    {
+      "name": "colossus-fire-event"
+    },
+    {
+      "name": "colossus-write-logs"
+    }
+  ],
+  "mustUpdateAt": "2024-12-01",
+  "categories": [
+    "store-content",
+    "institutional"
+  ],
+  "scripts": {
+    "postreleasy": "vtex publish --verbose"
+  },
+  "$schema": "https://raw.githubusercontent.com/vtex/node-vtex-api/master/gen/manifest.schema"
+}
